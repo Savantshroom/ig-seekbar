@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "IG 進度條",
+  "version": "1.0.0",
+  "description": "在 Instagram 影片上加一條可點、可拖的播放進度條。",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

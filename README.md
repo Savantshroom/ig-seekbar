@@ -1,0 +1,46 @@
+# IG 進度條 / Instagram Seek Bar
+
+在電腦版 Instagram 網頁的影片底部加一條進度條，可以點、可以拖、滑過會顯示時間。
+Adds a seek bar to videos on instagram.com (desktop browser): click, drag, or hover to see the time.
+
+**[下載安裝包 / Download](https://github.com/Savantshroom/ig-seekbar/releases/latest/download/ig-seekbar-1.0.0.zip)**
+
+非 Instagram 官方出品。Unofficial, not affiliated with Instagram.
+
+## 安裝（約 1 分鐘）
+
+1. 解壓縮，把 `instagram-seekbar` 資料夾放到一個**不會刪掉的地方**（不要留在下載資料夾）。
+2. 打開 Chrome，網址列輸入 `chrome://extensions`
+3. 打開右上角的「開發人員模式」
+4. 把整個 `instagram-seekbar` 資料夾**拖進那個頁面**（或按「載入未封裝項目」選它）
+5. 回到 Instagram 重新整理
+
+### 讓 Claude Code 或 Codex 幫你
+
+把 zip 下載好，貼這句給它：
+
+> 解壓縮我下載資料夾裡的 ig-seekbar zip，讀裡面的 AGENTS.md，照著幫我安裝。
+
+第 4 步仍要你自己拖，AI 沒辦法代替。
+
+## Install (about 1 minute)
+
+1. Unzip and put the `instagram-seekbar` folder somewhere **permanent** (not Downloads).
+2. In Chrome, go to `chrome://extensions`
+3. Turn on **Developer mode** (top right)
+4. **Drag the whole `instagram-seekbar` folder** onto that page (or click "Load unpacked" and pick it)
+5. Reload Instagram
+
+With Claude Code or Codex, paste this:
+
+> Unzip the ig-seekbar zip in my Downloads folder, read AGENTS.md inside it, and help me install it.
+
+You still do step 4 yourself.
+
+## 注意 / Notes
+
+- 不要搬移或刪除資料夾，否則外掛會失效。Don't move or delete the folder after installing.
+- 只在 `www.instagram.com` 執行，不連網、不收集資料。Chrome 會顯示它能讀取和變更 Instagram 網頁的資料，這是畫進度條需要的。Runs only on `www.instagram.com`; makes no network requests and collects nothing.
+- 只在 macOS 的 Google Chrome 測過 Reels 和貼文彈出視窗。其他瀏覽器（Edge、Brave、Dia、Arc）、Windows、首頁動態、限時動態還沒測。Tested only on Reels and the post pop-up in Google Chrome on macOS.
+- 手機 App 不能用。Does not work in the phone app.
+- 移除：在 `chrome://extensions` 按「移除」。Uninstall: click Remove on `chrome://extensions`.

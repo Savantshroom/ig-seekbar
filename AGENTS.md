@@ -1,0 +1,23 @@
+# Install guide for AI coding agents (Claude Code, Codex, etc.)
+
+This folder is a Manifest V3 browser extension that adds a seek bar to videos on instagram.com.
+Reply to the user in the language they use.
+
+## Steps
+
+1. Read `manifest.json` and `content.js`. Tell the user in one or two sentences what the code does
+   and what it can access, based on what you actually read.
+2. Copy this folder to a permanent location:
+   - macOS / Linux: `~/browser-extensions/instagram-seekbar`
+   - Windows: `%USERPROFILE%\browser-extensions\instagram-seekbar`
+   If something is already there, ask before replacing it.
+3. Show the copied folder in the file manager (`open -R <path>` on macOS, `explorer /select,<path>` on Windows).
+4. Ask the user to finish the install themselves:
+   open `chrome://extensions`, turn on Developer mode, drag the `instagram-seekbar` folder onto the page.
+   Do not try to automate this step and do not edit browser profile files.
+5. After they confirm, ask them to reload an Instagram Reel and check for the bar at the bottom of the video.
+
+## Updating
+
+Replace the files in the permanent folder, then have the user click the reload icon on the extension's card
+in `chrome://extensions` and reload Instagram.
