@@ -3,6 +3,13 @@
 This folder is a Manifest V3 browser extension that adds a seek bar to videos on instagram.com.
 Reply to the user in the language they use.
 
+## Getting the files
+
+If the user gave you only the repository link, download
+`https://github.com/Savantshroom/ig-seekbar/releases/latest/download/ig-seekbar.zip`
+and unzip it into a new, empty temporary directory. It contains one folder, `instagram-seekbar`;
+that is "this folder" below. If you already have the folder, skip this.
+
 ## Steps
 
 1. Read `manifest.json`, `content.js` and `popup.html` (the toolbar popup, which only holds links). Tell the user in one or two sentences what the code does

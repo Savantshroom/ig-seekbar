@@ -25,11 +25,11 @@ PayPal US$5 · [台灣刷卡 / Taiwan credit card](https://portaly.cc/davischang
 
 ### 讓 Claude Code 或 Codex 幫你
 
-把 zip 下載好，貼這句給它：
+不用先下載，把這句貼給它：
 
-> 解壓縮我下載資料夾裡的 ig-seekbar zip，讀裡面的 AGENTS.md，照著幫我安裝。
+> 幫我安裝這個外掛，照裡面的 AGENTS.md 做：https://github.com/Savantshroom/ig-seekbar
 
-第 4 步仍要你自己拖，AI 沒辦法代替。
+第 4 步仍要你自己拖，AI 沒辦法代替。需要能在你電腦上執行指令的 AI，網頁版聊天不行。
 
 ## Install (about 1 minute)
 
@@ -43,11 +43,11 @@ Optional: pin "IG 進度條" from the puzzle-piece menu; clicking the icon shows
 
 **Updating from 1.0:** download the new zip, overwrite the files in your folder, then click reload on the extension's card in `chrome://extensions`.
 
-With Claude Code or Codex, paste this:
+With Claude Code or Codex, no need to download first. Paste this:
 
-> Unzip the ig-seekbar zip in my Downloads folder, read AGENTS.md inside it, and help me install it.
+> Install this extension for me, following the AGENTS.md inside: https://github.com/Savantshroom/ig-seekbar
 
-You still do step 4 yourself.
+You still do step 4 yourself. The AI must be able to run commands on your computer; a web chat can't.
 
 ## 注意 / Notes
 
