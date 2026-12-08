@@ -3,7 +3,7 @@
 在電腦版 Instagram 網頁的影片底部加一條進度條，可以點、可以拖、滑過會顯示時間。
 Adds a seek bar to videos on instagram.com (desktop browser): click, drag, or hover to see the time.
 
-**[下載安裝包 / Download](https://github.com/Savantshroom/ig-seekbar/releases/latest/download/ig-seekbar-1.0.0.zip)**
+**[下載安裝包 / Download](https://github.com/Savantshroom/ig-seekbar/releases/latest/download/ig-seekbar.zip)**
 
 <a href="https://paypal.me/davishappylink/5USD"><img src=".github/coffee.svg" width="320" alt="請我喝杯咖啡 / Buy me a coffee (PayPal, US$5)"></a>
 
@@ -18,6 +18,10 @@ PayPal US$5 · [台灣刷卡 / Taiwan credit card](https://portaly.cc/davischang
 3. 打開右上角的「開發人員模式」
 4. 把整個 `instagram-seekbar` 資料夾**拖進那個頁面**（或按「載入未封裝項目」選它）
 5. 回到 Instagram 重新整理
+
+（可選）按工具列的拼圖圖示，把「IG 進度條」釘選起來，點圖示可看用法。
+
+**從 1.0 更新：** 下載新的 zip，用裡面的檔案覆蓋原本的資料夾，再到 `chrome://extensions` 按這個外掛的重新載入。
 
 ### 讓 Claude Code 或 Codex 幫你
 
@@ -34,6 +38,10 @@ PayPal US$5 · [台灣刷卡 / Taiwan credit card](https://portaly.cc/davischang
 3. Turn on **Developer mode** (top right)
 4. **Drag the whole `instagram-seekbar` folder** onto that page (or click "Load unpacked" and pick it)
 5. Reload Instagram
+
+Optional: pin "IG 進度條" from the puzzle-piece menu; clicking the icon shows how to use it.
+
+**Updating from 1.0:** download the new zip, overwrite the files in your folder, then click reload on the extension's card in `chrome://extensions`.
 
 With Claude Code or Codex, paste this:
 

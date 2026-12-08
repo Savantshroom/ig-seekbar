@@ -5,7 +5,7 @@ Reply to the user in the language they use.
 
 ## Steps
 
-1. Read `manifest.json` and `content.js`. Tell the user in one or two sentences what the code does
+1. Read `manifest.json`, `content.js` and `popup.html` (the toolbar popup, which only holds links). Tell the user in one or two sentences what the code does
    and what it can access, based on what you actually read.
 2. Copy this folder to a permanent location:
    - macOS / Linux: `~/browser-extensions/instagram-seekbar`
