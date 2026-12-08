@@ -5,6 +5,10 @@ Adds a seek bar to videos on instagram.com (desktop browser): click, drag, or ho
 
 **[下載安裝包 / Download](https://github.com/Savantshroom/ig-seekbar/releases/latest/download/ig-seekbar-1.0.0.zip)**
 
+<a href="https://paypal.me/davishappylink/5USD"><img src=".github/coffee.svg" width="320" alt="請我喝杯咖啡 / Buy me a coffee (PayPal, US$5)"></a>
+
+PayPal US$5 · [台灣刷卡 / Taiwan credit card](https://portaly.cc/davischang/support)
+
 非 Instagram 官方出品。Unofficial, not affiliated with Instagram.
 
 ## 安裝（約 1 分鐘）
@@ -37,13 +41,6 @@ With Claude Code or Codex, paste this:
 
 You still do step 4 yourself.
 
-## 請我喝杯咖啡 / Buy me a coffee
-
-外掛免費。覺得好用的話，歡迎贊助。It's free. Tips are welcome.
-
-- [PayPal](https://paypal.me/davishappylink/5USD)
-- [台灣刷卡 / Taiwan credit card (Portaly)](https://portaly.cc/davischang/support)
-
 ## 注意 / Notes
 
 - 不要搬移或刪除資料夾，否則外掛會失效。Don't move or delete the folder after installing.
@@ -51,3 +48,12 @@ You still do step 4 yourself.
 - 只在 macOS 的 Google Chrome 測過 Reels 和貼文彈出視窗。其他瀏覽器（Edge、Brave、Dia、Arc）、Windows、首頁動態、限時動態還沒測。Tested only on Reels and the post pop-up in Google Chrome on macOS.
 - 手機 App 不能用。Does not work in the phone app.
 - 移除：在 `chrome://extensions` 按「移除」。Uninstall: click Remove on `chrome://extensions`.
+
+## 裝好了？請我喝杯咖啡 / Working? Buy me a coffee
+
+這個外掛免費。如果它幫你省了幾次整支重看，歡迎請我喝杯咖啡。
+It's free. If it saved you a rewatch or two, you can buy me a coffee.
+
+<a href="https://paypal.me/davishappylink/5USD"><img src=".github/coffee.svg" width="320" alt="請我喝杯咖啡 / Buy me a coffee (PayPal, US$5)"></a>
+
+PayPal US$5 · [台灣刷卡 / Taiwan credit card](https://portaly.cc/davischang/support)
