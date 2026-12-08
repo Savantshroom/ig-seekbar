@@ -37,6 +37,13 @@ With Claude Code or Codex, paste this:
 
 You still do step 4 yourself.
 
+## 請我喝杯咖啡 / Buy me a coffee
+
+外掛免費。覺得好用的話，歡迎贊助。It's free. Tips are welcome.
+
+- [PayPal](https://paypal.me/davishappylink/5USD)
+- [台灣刷卡 / Taiwan credit card (Portaly)](https://portaly.cc/davischang/support)
+
 ## 注意 / Notes
 
 - 不要搬移或刪除資料夾，否則外掛會失效。Don't move or delete the folder after installing.
